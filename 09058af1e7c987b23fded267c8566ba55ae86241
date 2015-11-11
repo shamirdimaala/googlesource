@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "965f3af9_3b5fe3c1",
+        "filename": "google/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1055953
+      },
+      "writtenOn": "2015-11-11T23:44:29Z",
+      "side": 1,
+      "message": "nit: I would suggest adding the date of last sync here (since it won\u0027t be obvious from CLs).\n\nThis was something I was thinking about just the other day of needing to add to roots.pem; it\u0027s clear in the internal tree, but when hosted on pki.google.com, it loses that metadata.",
+      "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b668be9f_1c869982",
+        "filename": "google/extract_from_pem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1055953
+      },
+      "writtenOn": "2015-11-11T23:44:29Z",
+      "side": 1,
+      "message": "I would discourage this approach; I\u0027m not too keen on M2Crypto in general (for other reasons), but there\u0027s also the risk of future changes in BoringSSL.\n\nDo you know what dependencies this script is allowed to have? You could either shell out to [Boring/Open]SSL and get the -fingerprint, or just use the c_rehash (... if BoringSSL still ships w/ that :P)\n\nI\u0027m also not sure who the consumers of this directory will be, but [Open/Boring]SSL fully support just a single PEM file using the X509_LOOKUP_by_file method (and has appropriate APIs).\n\nHowever, if this is interacting with the Android KeyStore APIs, then yeah, you need to split the files up, and using M2Crypto is not the end of the world because the KeyStore APIs will use their own hash method and that will keep things from getting out of sync.",
+      "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

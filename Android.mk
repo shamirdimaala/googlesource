@@ -15,6 +15,8 @@
 
 LOCAL_PATH := $(call my-dir)
 
+include $(all-subdir-makefiles)
+
 #
 # Definitions for installing Certificate Authority (CA) certificates
 #

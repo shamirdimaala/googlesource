@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "16c50ace_6e4260ed",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2015-11-12T01:13:32Z",
+      "side": 1,
+      "message": "This will invalidate LOCAL_PATH defined in this file, and the following rules that depend on LOCAL_PATH won\u0027t work.\nPlease move it to the last line of this file as:\ninclude $(call all-makefiles-under,$(LOCAL_PATH))",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 31
+      },
+      "revId": "967d039ca3a87830b417ca76c1e09a456a8cd18a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16ac2a06_ec4ca01d",
+        "filename": "google/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2015-11-12T01:13:32Z",
+      "side": 1,
+      "message": "You don\u0027t need to redefine these macros:\nyou can use the ones define in the parent Android.mk, if this file is included at the bottom of the parent Android.mk",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 5
+      },
+      "revId": "967d039ca3a87830b417ca76c1e09a456a8cd18a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

@@ -69,6 +69,24 @@
       "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7662c6c1_cb7455dd",
+        "filename": "google/extract_from_pem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1055953
+      },
+      "writtenOn": "2015-11-13T17:28:26Z",
+      "side": 1,
+      "message": "Entirely reasonable; this use of M2Crypto is in the safe zone (compared to some of the bugs I\u0027ve had to deal with) - although I\u0027m not entirely sure if the fingerprint code is correct.\n\nIIRC, the cacerts package still uses the old fingerprint method (which is the MD5 hash of the DER of the subject DN), rather than the new form (which is the SHA-1 hash of the normalized subject DN, reencoded as DER). Have you actually validated that the script yields matching results to some set of known answers?",
+      "parentUuid": "16ac2a06_8cf51c7c",
+      "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

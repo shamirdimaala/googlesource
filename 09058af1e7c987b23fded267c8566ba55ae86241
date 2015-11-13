@@ -87,6 +87,24 @@
       "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b532b27_e91051da",
+        "filename": "google/extract_from_pem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1079236
+      },
+      "writtenOn": "2015-11-13T17:43:51Z",
+      "side": 1,
+      "message": "I\u0027ve run diffs against the existing android cacerts directory. FWIW, the fingerprint that goes in each file is SHA-1 (and identical to \u0027openssl -fingerprint\u0027) but the file-name of each cert is based on old-style subject hashing (and identical to \u0027openssl -subject_hash_old\u0027).",
+      "parentUuid": "7662c6c1_cb7455dd",
+      "revId": "09058af1e7c987b23fded267c8566ba55ae86241",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

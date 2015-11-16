@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96d1fa8e_a9a9ebfe",
+        "filename": "google/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2015-11-16T23:05:42Z",
+      "side": 1,
+      "message": "It might be more useful to have this in a separate file that is written by the extract_from_pem.py script when it is run. It would be easy to overlook updating this otherwise.",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 36
+      },
+      "revId": "2e892934b028497fd657b09a6d0be86467e9c531",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6da7ea7_b48c9b58",
+        "filename": "google/extract_from_pem.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2015-11-16T23:05:42Z",
+      "side": 1,
+      "message": "We usually put \"# apt-get install python-m2crypto\" after this import statement because that will be shown in the stack trace.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 15
+      },
+      "revId": "2e892934b028497fd657b09a6d0be86467e9c531",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db847bce_56b354c2",
+        "filename": "google/extract_from_pem.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2015-11-16T23:05:42Z",
+      "side": 1,
+      "message": "What about existing files that have been removed from roots.pem? One could delete all the files or track all the files with the format %08x.%d",
+      "range": {
+        "startLine": 61,
+        "startChar": 2,
+        "endLine": 61,
+        "endChar": 65
+      },
+      "revId": "2e892934b028497fd657b09a6d0be86467e9c531",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

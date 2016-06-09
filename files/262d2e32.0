@@ -1,0 +1,35 @@
+-----BEGIN CERTIFICATE-----
+MIIBGzCBwaADAgECAgEBMAoGCCqGSM49BAMCMBYxFDASBgNVBAMMC2JsYWNrc2Vh
+bGNhMCAXDTE1MDIxMjIyNTcyNVoYDzIxMDAwNjEyMjI1NzI1WjAWMRQwEgYDVQQD
+DAtibGFja3NlYWxjYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABLK1IMycJvcH
+yo2gkGv/FjxVaOpYZM0iHnFKAD/62qG/mFXKekSoMlZqaUHEVG65/l+yzjj+JLQs
+a23WhS22gUYwCgYIKoZIzj0EAwIDSQAwRgIhAJmaqh38kbajdX+rxQorfaLk30Kx
+mqLpRQ8X68z/kb9PAiEAhETvquCbZQYnKUZCakOv02Dj9LlLApZSPU8NybOBXp4=
+-----END CERTIFICATE-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 1 (0x1)
+    Signature Algorithm: ecdsa-with-SHA256
+        Issuer: CN=blacksealca
+        Validity
+            Not Before: Feb 12 22:57:25 2015 GMT
+            Not After : Jun 12 22:57:25 2100 GMT
+        Subject: CN=blacksealca
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:b2:b5:20:cc:9c:26:f7:07:ca:8d:a0:90:6b:ff:
+                    16:3c:55:68:ea:58:64:cd:22:1e:71:4a:00:3f:fa:
+                    da:a1:bf:98:55:ca:7a:44:a8:32:56:6a:69:41:c4:
+                    54:6e:b9:fe:5f:b2:ce:38:fe:24:b4:2c:6b:6d:d6:
+                    85:2d:b6:81:46
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+    Signature Algorithm: ecdsa-with-SHA256
+         30:46:02:21:00:99:9a:aa:1d:fc:91:b6:a3:75:7f:ab:c5:0a:
+         2b:7d:a2:e4:df:42:b1:9a:a2:e9:45:0f:17:eb:cc:ff:91:bf:
+         4f:02:21:00:84:44:ef:aa:e0:9b:65:06:27:29:46:42:6a:43:
+         af:d3:60:e3:f4:b9:4b:02:96:52:3d:4f:0d:c9:b3:81:5e:9e
+SHA1 Fingerprint=3B:2C:F9:D8:AC:E3:29:70:59:AE:09:89:75:43:85:4A:19:9E:A8:11

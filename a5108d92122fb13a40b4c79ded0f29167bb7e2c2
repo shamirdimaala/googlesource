@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "320dec9b_7698292c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2018-07-05T14:23:45Z",
+      "side": 1,
+      "message": "used compare-target-files.sh too -- I\u0027m seeing diffs on the aosp builds, but not the internal ones. Colin, any idea if that\u0027s normal for -eng builds ? Couldn\u0027t find any real diffs when looking closer at a few files.",
+      "revId": "a5108d92122fb13a40b4c79ded0f29167bb7e2c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

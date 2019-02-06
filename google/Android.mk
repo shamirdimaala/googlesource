@@ -19,19 +19,6 @@ cacerts_google := $(call all-files-under,files)
 
 $(foreach cacert,$(cacerts_google),$(eval \
 	$(call include-prebuilt-with-destination-directory,\
-		target-cacert-google-$(notdir $(cacert)),\
-		$(cacert),\
-		$(TARGET_OUT)/etc/security/cacerts_google\
-	)\
-))
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := cacerts_google
-LOCAL_REQUIRED_MODULES := $(foreach cacert,$(cacerts_google),target-cacert-google-$(notdir $(cacert)))
-include $(BUILD_PHONY_PACKAGE)
-
-$(foreach cacert,$(cacerts_google),$(eval \
-	$(call include-prebuilt-with-destination-directory,\
 		host-cacert-google-$(notdir $(cacert)),\
 		$(cacert),\
 		$(HOST_OUT)/etc/security/cacerts_google\

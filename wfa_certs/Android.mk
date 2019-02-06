@@ -17,16 +17,6 @@ LOCAL_PATH := $(call my-dir)
 
 cacerts_wfa := $(call all-files-under,files)
 
-#This target is reference by frameworks/opt/net/wifi/service/Android.mk and used by WfaKeyStore
-cacerts_wfa_target_directory := $(TARGET_OUT)/etc/security/cacerts_wfa
-$(foreach cacert, $(cacerts_wfa), $(eval $(call include-prebuilt-with-destination-directory,target-cacert-wifi-$(notdir $(cacert)),$(cacert),$(cacerts_wfa_target_directory))))
-cacerts_wfa_target := $(addprefix $(cacerts_wfa_target_directory)/,$(foreach cacert,$(cacerts_wfa),$(notdir $(cacert))))
-.PHONY: cacerts_wfa
-cacerts_wfa: $(cacerts_wfa_target)
-
-# This is so that build/target/product/core.mk can use cacerts_wfa in PRODUCT_PACKAGES
-ALL_MODULES.cacerts_wfa.INSTALLED := $(cacerts_wfa_target)
-
 cacerts_wfa_host_directory := $(HOST_OUT)/etc/security/cacerts_wfa
 $(foreach cacert, $(cacerts_wfa), $(eval $(call include-prebuilt-with-destination-directory,host-cacert-wifi-$(notdir $(cacert)),$(cacert),$(cacerts_wfa_host_directory))))
 

@@ -45,19 +45,6 @@ cacerts := $(call all-files-under,files)
 
 $(foreach cacert,$(cacerts),$(eval \
   $(call include-prebuilt-with-destination-directory,\
-    target-cacert-$(notdir $(cacert)),\
-    $(cacert),\
-    $(TARGET_OUT)/etc/security/cacerts\
-  )\
-))
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := cacerts
-LOCAL_REQUIRED_MODULES := $(foreach cacert,$(cacerts),target-cacert-$(notdir $(cacert)))
-include $(BUILD_PHONY_PACKAGE)
-
-$(foreach cacert,$(cacerts),$(eval \
-  $(call include-prebuilt-with-destination-directory,\
     host-cacert-$(notdir $(cacert)),\
     $(cacert),\
     $(HOST_OUT)/etc/security/cacerts\

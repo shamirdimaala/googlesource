@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ee44e1eb_838483d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-06T21:16:50Z",
+      "side": 1,
+      "message": "We try to downplay the \"blueprint\" name to avoid confusion with go/blueprint.  \"Convert to Soong\" is fine.",
+      "range": {
+        "startLine": 7,
+        "startChar": 40,
+        "endLine": 7,
+        "endChar": 49
+      },
+      "revId": "12794b45fb430033be9548aeb122dcbe2974dfb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b14c06c_7c905039",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-06T21:16:50Z",
+      "side": 1,
+      "message": "This is merged now",
+      "revId": "12794b45fb430033be9548aeb122dcbe2974dfb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdde7a42_d4a13d35",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-06T21:16:50Z",
+      "side": 1,
+      "message": "We usually order these into stdlib, blueprint, then soong, with each separated by a blank line",
+      "revId": "12794b45fb430033be9548aeb122dcbe2974dfb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85e600eb_f7dd8824",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-06T21:16:50Z",
+      "side": 1,
+      "message": "LoadHook",
+      "range": {
+        "startLine": 22,
+        "startChar": 19,
+        "endLine": 22,
+        "endChar": 26
+      },
+      "revId": "12794b45fb430033be9548aeb122dcbe2974dfb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

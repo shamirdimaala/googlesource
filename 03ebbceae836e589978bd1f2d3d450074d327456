@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "970269a2_7ada8aa0",
+        "filename": "google/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-07T21:30:27Z",
+      "side": 1,
+      "message": "We usually use something like ca_certificates_host, or make ca_certificates support host_supported: true and:\n\ntarget: {\n    android: {\n        module_name_prefix: \"target-cacert-google-\",\n    },\n    host: {\n        module_name_prefix: \"host-cacert-google-\",\n    },\n},",
+      "revId": "03ebbceae836e589978bd1f2d3d450074d327456",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a26b453c_5735c383",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 6
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2019-02-07T21:30:27Z",
+      "side": 1,
+      "message": "err can be nil here if len(srcs) \u003d\u003d 0",
+      "range": {
+        "startLine": 28,
+        "startChar": 32,
+        "endLine": 28,
+        "endChar": 35
+      },
+      "revId": "03ebbceae836e589978bd1f2d3d450074d327456",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59e9e1cb_e0c24c57",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1042885
+      },
+      "writtenOn": "2019-02-07T11:35:49Z",
+      "side": 1,
+      "message": "I don\u0027t know anything about Soong, but it seems like you should return after this since err !\u003d nil implies srcs can\u0027t be relied upon.",
+      "revId": "2886577f6d25d54b9667cb72a55555dd25dbd0f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

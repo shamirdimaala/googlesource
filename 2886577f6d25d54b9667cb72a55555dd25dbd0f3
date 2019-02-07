@@ -16,6 +16,24 @@
       "revId": "2886577f6d25d54b9667cb72a55555dd25dbd0f3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98817cc8_e6a3d262",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1060667
+      },
+      "writtenOn": "2019-02-07T16:26:44Z",
+      "side": 1,
+      "message": "Good catch. Also added a check for len(srcs).",
+      "parentUuid": "59e9e1cb_e0c24c57",
+      "revId": "2886577f6d25d54b9667cb72a55555dd25dbd0f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

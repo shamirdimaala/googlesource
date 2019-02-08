@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "aa06ae68_aa0374ed",
+        "filename": "google/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1060667
+      },
+      "writtenOn": "2019-02-08T16:27:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "970269a2_7ada8aa0",
+      "revId": "03ebbceae836e589978bd1f2d3d450074d327456",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a26b453c_5735c383",
         "filename": "soong/ca_certificates.go",
         "patchSetId": 6
@@ -39,6 +57,30 @@
       "revId": "03ebbceae836e589978bd1f2d3d450074d327456",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4336703_9a319d64",
+        "filename": "soong/ca_certificates.go",
+        "patchSetId": 6
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1060667
+      },
+      "writtenOn": "2019-02-08T16:27:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a26b453c_5735c383",
+      "range": {
+        "startLine": 28,
+        "startChar": 32,
+        "endLine": 28,
+        "endChar": 35
+      },
+      "revId": "03ebbceae836e589978bd1f2d3d450074d327456",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

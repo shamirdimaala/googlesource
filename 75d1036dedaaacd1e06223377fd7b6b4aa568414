@@ -1,0 +1,10 @@
+Autosubmit+1: Tobias Thierer <tobiast@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+2: Brian Carlstrom <bdc@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 02 Jan 2020 19:51:33 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/system/ca-certificates/+/1198428
+Project: platform/system/ca-certificates
+Branch: refs/heads/master

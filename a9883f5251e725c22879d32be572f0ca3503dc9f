@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007873636",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1573983?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "041cd189_cc09ca9e",
+        "filename": "METADATA",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-04T01:23:57Z",
+      "side": 1,
+      "message": "Unrecognized finding :\nLICENSING...Agreement\n",
+      "range": {
+        "startLine": 1,
+        "startChar": 32,
+        "endLine": 6,
+        "endChar": 45
+      },
+      "revId": "a9883f5251e725c22879d32be572f0ca3503dc9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

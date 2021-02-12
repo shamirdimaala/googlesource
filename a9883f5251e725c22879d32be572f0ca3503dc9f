@@ -16,6 +16,29 @@
       "message": "Dash, please advise.",
       "revId": "a9883f5251e725c22879d32be572f0ca3503dc9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28fe1251_7f551ead",
+        "filename": "METADATA",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1604402
+      },
+      "writtenOn": "2021-02-12T13:46:35Z",
+      "side": 1,
+      "message": "the cert is expiring in March this year, so we are likely to remove it in T. Do we need to adjust this metadata then?",
+      "range": {
+        "startLine": 5,
+        "startChar": 42,
+        "endLine": 5,
+        "endChar": 53
+      },
+      "revId": "a9883f5251e725c22879d32be572f0ca3503dc9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

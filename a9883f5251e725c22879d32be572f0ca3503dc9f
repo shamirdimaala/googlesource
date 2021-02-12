@@ -39,6 +39,30 @@
       },
       "revId": "a9883f5251e725c22879d32be572f0ca3503dc9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b216151_876f5a77",
+        "filename": "METADATA",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2021-02-12T15:18:01Z",
+      "side": 1,
+      "message": "After the project contains no BY_EXCEPTION_ONLY code, changing the license_type to match the most restrictive license that remains will take a burden off any teams that want to use the project.\n\nAs I understand it, BY_EXCEPTION_ONLY means pcounsel has to sign-off on using it so that requirement would go away.\n\nAnd of course, if future certificates arrive with special license requirements, those will have to be reviewed carefully and the license_type maintained to match the most restrictive found.",
+      "parentUuid": "28fe1251_7f551ead",
+      "range": {
+        "startLine": 5,
+        "startChar": 42,
+        "endLine": 5,
+        "endChar": 53
+      },
+      "revId": "a9883f5251e725c22879d32be572f0ca3503dc9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

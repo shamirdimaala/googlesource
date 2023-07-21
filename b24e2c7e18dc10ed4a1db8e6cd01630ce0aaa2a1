@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dd35517_36742a14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-07-21T17:02:00Z",
+      "side": 1,
+      "message": "I don\u0027t have DrNo here.",
+      "revId": "b24e2c7e18dc10ed4a1db8e6cd01630ce0aaa2a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

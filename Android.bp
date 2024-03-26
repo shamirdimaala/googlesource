@@ -29,8 +29,16 @@ license {
     license_text: [],
 }
 
-prebuilt_etc {
+ca_certificates {
     name: "cacerts",
-    srcs: ["files/*"],
-    sub_dir: "security/cacerts",
+    src_dir: "files",
+    dest_dir: "security/cacerts",
+    module_name_prefix: "target-cacert-",
+}
+
+ca_certificates_host {
+    name: "cacerts-host",
+    src_dir: "files",
+    dest_dir: "security/cacerts",
+    module_name_prefix: "host-cacert-",
 }

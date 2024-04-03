@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b55688c_a0dfb830",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2062363
+      },
+      "writtenOn": "2024-04-03T18:44:12Z",
+      "side": 1,
+      "message": "https://source.android.com/docs/setup/create/devices#845cdragonboard",
+      "revId": "fb5214798155bf7e5a14bf286a0f3725e69b23d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {

@@ -33,6 +33,23 @@
       "message": "Nice!",
       "revId": "5df7f21f670c5d2eb9bb23aa8b3c0270f42cc3d1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51e25456_c6941cbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3251382
+      },
+      "writtenOn": "2024-05-01T09:57:08Z",
+      "side": 1,
+      "message": "git fetch https://android.googlesource.com/platform/system/ca-certificates refs/changes/68/3002568/1 \u0026\u0026 git checkout -b change-3002568 FETCH_HEAD",
+      "revId": "5df7f21f670c5d2eb9bb23aa8b3c0270f42cc3d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [

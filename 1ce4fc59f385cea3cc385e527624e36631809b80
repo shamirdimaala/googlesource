@@ -34,6 +34,24 @@
       "parentUuid": "f9e909d5_39cd4259",
       "revId": "1ce4fc59f385cea3cc385e527624e36631809b80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7604c4b7_302541e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2024-05-22T11:27:15Z",
+      "side": 1,
+      "message": "Oh... I suspect that\u0027s because it never used to be AOSP-first.\n\nBut also we don\u0027t ship this project in CTS, the certs will already be on the device under test, so I suspect you can just drop this CL.",
+      "parentUuid": "39eb37f7_df7bff17",
+      "revId": "1ce4fc59f385cea3cc385e527624e36631809b80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

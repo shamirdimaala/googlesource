@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb0dd58a_7562d020",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3660019
+      },
+      "writtenOn": "2024-10-04T06:41:45Z",
+      "side": 1,
+      "message": "Trigger settings and factory reset",
+      "revId": "7b1d22ba322ead56294263d10f681076e9f43ff5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

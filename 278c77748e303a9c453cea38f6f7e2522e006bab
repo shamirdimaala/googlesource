@@ -33,6 +33,23 @@
       "message": "I257efefaf16f832fd4e347e2e3cdf7ae04486a88",
       "revId": "278c77748e303a9c453cea38f6f7e2522e006bab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ebcd514_65dbbec8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3845496
+      },
+      "writtenOn": "2025-02-27T09:35:19Z",
+      "side": 1,
+      "message": "Move comment to license_note\n\nComments not preserved during refresh.\n\nBug: 68860345\n\nTest: m nothing\nChange-Id: I257efefaf16f832fd4e347e2e3cdf7ae04486a88",
+      "revId": "278c77748e303a9c453cea38f6f7e2522e006bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [

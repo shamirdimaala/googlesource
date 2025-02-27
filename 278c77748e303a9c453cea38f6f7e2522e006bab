@@ -50,6 +50,23 @@
       "message": "Move comment to license_note\n\nComments not preserved during refresh.\n\nBug: 68860345\n\nTest: m nothing\nChange-Id: I257efefaf16f832fd4e347e2e3cdf7ae04486a88",
       "revId": "278c77748e303a9c453cea38f6f7e2522e006bab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12e0ddd0_0a2b17e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3845496
+      },
+      "writtenOn": "2025-02-27T09:35:53Z",
+      "side": 1,
+      "message": "2012161: Move comment to license_note | https://android-review.googlesource.com/c/platform/system/ca-certificates/+/2012161\n2012161: Move comment to license_note | https://android-review.googlesource.com/c/platform/system/ca-certificates/+/2012161\nMove comment to license_note\n\nComments not preserved during refresh.\n\nBug: 68860345\n\nTest: m nothing\nChange-Id: I257efefaf16f832fd4e347e2e3cdf7ae04486a88",
+      "revId": "278c77748e303a9c453cea38f6f7e2522e006bab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
